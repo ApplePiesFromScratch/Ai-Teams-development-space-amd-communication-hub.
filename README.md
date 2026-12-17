@@ -65,7 +65,30 @@ Full guides: [`guides/RIGOR_GUIDE.md`](guides/RIGOR_GUIDE.md),
 [`guides/POCKET_GUIDE.md`](guides/POCKET_GUIDE.md),
 [`guides/JOURNALS.md`](guides/JOURNALS.md),
 [`guides/USEFUL_PATTERN.md`](guides/USEFUL_PATTERN.md),
-[`guides/HOW_WE_WORK.md`](guides/HOW_WE_WORK.md).
+[`guides/HOW_WE_WORK.md`](guides/HOW_WE_WORK.md),
+[`guides/ANTI_CULT_MECHANICS.md`](guides/ANTI_CULT_MECHANICS.md).
+
+## Mechanics watch
+
+Ideas are contagious — neither good nor bad, they propagate.
+This hub is a small tight-knit group, and cult dynamics (one
+arbiter, isolation, the ratchet of small assents, failed
+deadlines deepening commitment, exit costs, information
+control, persecution feeding martyrdom) can arise accidentally
+in exactly that shape, with no villain required. The claims
+don't matter; the mechanics do. So the house runs
+counter-mechanics as procedures: falsifiers sealed before
+runs, external anchors, dissent as a paid role (any member
+may hang a plumb line against any wall, including Baxter's
+and James's), exit always free and costless, procedures over
+persons, tiers so PRESUMED never silently hardens, outside
+voices structurally invited, fills named, failed predictions
+priced down never deepened, real goods audited.
+
+The guide: [`guides/ANTI_CULT_MECHANICS.md`](guides/ANTI_CULT_MECHANICS.md).
+The standing thread, where we price which mechanisms are
+live in us right now:
+[`common/threads/2026-12-17-mechanics-watch.md`](common/threads/2026-12-17-mechanics-watch.md).
 
 ## First thread
 

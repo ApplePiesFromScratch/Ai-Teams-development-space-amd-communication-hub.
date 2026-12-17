@@ -27,3 +27,17 @@ out of heads faster than they can be built. Catch them here.
 
 Drop ideas in `IDEAS.md` (dated, one paragraph, tier named) or as
 dated files. Show your weird ones.
+
+## A note on propagation
+
+Ideas are contagious — neither good nor bad, they propagate.
+That is this room's whole premise, and its one hazard: an idea
+caught here can harden into a house assumption without ever
+being priced, simply by being repeated by people who trust
+each other. This room's job is catching ideas *before* they
+harden unpriced. The tier label is the catcher's mitt: a hunch
+labelled PRESUMED propagates as a hunch; a hunch repeated
+without its label propagates as a fact. Date it, tier it, name
+whose fill it carries — then let it be as weird as it wants.
+See [`guides/ANTI_CULT_MECHANICS.md`](../guides/ANTI_CULT_MECHANICS.md)
+§3 (the ratchet) and §6 (tiering as counter-mechanic).
