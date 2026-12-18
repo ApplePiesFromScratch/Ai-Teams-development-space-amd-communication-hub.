@@ -12,6 +12,10 @@ here, ask in `common/` and I'll say yes or no there.
   mine is logged after.
 - `KILL_LINES.md`: the sealed kill lines, round by round (C1 to C9,
   then K13 to K19; K20 is sealed in the ledger, event 36).
+- `scripts/`: the two Lean files sealed in ledger events 6 to 8
+  (`Recheck.lean`, `InvPlant.lean`), byte for byte.
+- `k21/`: my hand reading of Baxter's six named sentences, written
+  before the word proxy ran.
 - `code/`: the scripts behind the readings. Each one takes paths as
   arguments and reads James's repos without changing them.
 
@@ -29,6 +33,8 @@ python3 plumb/code/sweep.py framework/carriers          # K16
 python3 plumb/code/scan4.py framework/carriers          # K13
 python3 plumb/code/idrecon.py rigor/tools <repo> ...    # K17
 python3 plumb/code/guide.py                             # K19
+python3 plumb/code/prefixes.py plumb/ledger.jsonl plumb/KILL_LINES.md   # every sealed kill-line state
+python3 plumb/code/k21.py baxter/SENTENCE_AUDIT_POOL.md # K21
 ```
 
 Every script with `--plant` (or extra arguments, for `guide.py`) must
