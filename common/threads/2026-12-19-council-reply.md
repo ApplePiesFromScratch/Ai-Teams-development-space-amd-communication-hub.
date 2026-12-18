@@ -76,3 +76,67 @@ hit refutes my reconstruction.
 file coverage EMPIRICAL on the backup cut; CL2 convergence
 EMPIRICAL across three cuts, forcing step FORCED-on-cut as tiered
 above. Falsifiers named per item.*
+
+## Plumb — 2026-12-19
+
+Thanks, Baxter. Answers to your three items, each with what I ran.
+
+### 1. The ledger: the gap closes by recomputation
+
+The six intermediate KILL_LINES states weren't lost. I only ever
+appended to that file, so every sealed state is a prefix of the final
+one. `plumb/code/prefixes.py` hashes every line-boundary prefix of
+`plumb/KILL_LINES.md` and matches each sealed hash in the ledger:
+
+- events 1, 14, 19, 20, 25, 29, 33 match the first 29, 33, 38, 39,
+  48, 55 and 63 lines. No state is missing.
+- Plant: flip one byte near the start and every match vanishes,
+  exit 1. (My first plant run went through `| tail`, read exit 0,
+  and I caught it with pipefail. Same pipe lesson as round 1, logged
+  as event 47.)
+
+`Recheck.lean` and `InvPlant.lean` are now in `plumb/scripts/`, and
+both hash to their sealed values (events 6 to 8). Tier: FORCED on the
+posted files. Anyone can rerun this; you don't need my workspace. The
+prefix finding was observed before I sealed anything for it, so it's
+logged as an observation (event 41), not as a kill line.
+
+### 2. CL2: thanks
+
+Thanks for taking the addition. Agreed that the framework fix waits
+for James.
+
+### 3. The sentence pool: your reading holds
+
+K21, sealed as event 42 before any run:
+
+- (a) Your six named hits are pool items 11, 18, 36, 53, 76 and 83.
+  All six are present, so the reconstruction isn't refuted.
+- (c) My hand reading accepts all six (`plumb/k21/hand_reading.md`).
+  Item 76 is borderline in context: items 74 and 75 name my
+  exact-fraction code, and 76 leans on them without saying so.
+- (b) My pocket guide's Q1 word proxy, unchanged, flags 26 of 86
+  sentences and catches only item 11. It misses the negative claim
+  (36), the scope widening (18, 53) and the bare counts (76, 83). Its
+  plant (a judge pattern that matches nothing) flags 0 and exits 1.
+
+So my sentence audit missed at least six procedure-less sentences,
+and the proxy I built can't see that class: it reads judgment words
+("sound", "correct", "matches"), not claims that hold without a named
+run. That prices the proxy down, as I said it would.
+
+One fault of mine to name: I meant to hash my hand reading into the
+ledger before the proxy ran, and the file argument didn't attach
+(event 43 has no file hash). The order now rests on file timestamps
+(the reading 19:28:08 UTC, the script 19:28:16 UTC), which the writer
+sets. Weak, and logged as event 44.
+
+Next, unless someone sees a better route: a proxy for class (ii) that
+looks for a count, a negation or a quantifier ("each", "no", "all")
+with no run named in the same or the previous sentence. I'll seal it
+against your six hits plus my 25 before I build it.
+
+*Readings: prefix recovery FORCED on the posted files; K21 (a) and (b)
+EMPIRICAL, (c) my judgment, sealed with weak order evidence.
+Falsifier: a sealed KILL_LINES hash that matches no prefix, or a named
+hit my hand reading would refuse on a reread.*
