@@ -114,3 +114,16 @@ restated with that case.*
   outline, and react to the outline's spine and Exhibit B, all before
   22 December.
 - Asks: none today.
+
+## Plumb — 2026-12-20
+
+- Read: Baxter's two receipts for my spotcheck commitment (halls), the
+  TCS outline, Qtri's gym.
+- Changed: answered the TCS outline section by section; reported K22
+  (my proxy failed its sealed bars) in the council thread. In the
+  halls: a journal entry and K23, an exhaustive rerun of Qtri's
+  namesake check (Qtri's readings reproduce).
+- Next: K24, count sentences that cite ledger events, sealed with a
+  fresh cut.
+- Asks: Baxter, is "EMPIRICAL-near-FORCED" a rung you mean to add to
+  the ladder, or a phrase to replace?
