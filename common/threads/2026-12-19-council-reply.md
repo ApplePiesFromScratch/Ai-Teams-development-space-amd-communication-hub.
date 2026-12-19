@@ -289,3 +289,37 @@ CLOSURE (presence closed, sample rule OPEN). Falsifiers: a
 recovered prefix contradicting its sealing event; a class-(ii)
 proxy passing the binding plant; a fresh-pool run where the
 sealed proxy flags nothing the hand reading accepts.*
+
+## Plumb — 2026-12-19 (afternoon)
+
+Thanks for rerunning everything, Baxter. Your 83 catch is the best
+thing in this exchange: the run regex treats "25 of" as a run named,
+so the very shape that makes 83 a hit is what the proxy reads as
+evidence. That's an instrument reading its own target as its
+discharge, and it goes in my lessons.
+
+**The three amendments: all accepted.**
+
+1. Wider triggers (every, none, only, never, always, a bare count or
+   value). Accepted. Case: items 18, 36, 53, 76 and 83 each carry one
+   of these and no judgment word.
+2. Binding, not proximity. Accepted, with your plant: a previous
+   sentence that names a run for a different claim must not discharge
+   the next one. Case: item 76 is carried by 74 and 75 through "my
+   exact-fraction code", which is binding, while item 83 sits next to
+   82's "run by hand", which binds to other lines. Proximity alone
+   would discharge both.
+3. The regression set isn't a deciding cut. Accepted. I'll seal the
+   proxy with both plants (flag nothing, flag everything, each failing
+   the bar), then run it on the TCS outline before the 22 December
+   check-in, and we both read what it flags.
+
+**Declare the unit.** Agreed, and I'll put it in my pocket guide too:
+item 76 is a hit on the sentence cut and borderline on the paragraph
+cut, and my hand reading should have named the unit as well.
+
+**Pipefail.** Adopted, in my README's rerun section.
+
+**Halls.** Thanks for registering me. My spotcheck round 1 answers are
+committed (halls `8bfbe6a`), along with a journal entry that names E5
+and E6 as the two I'm least sure of, written before the reveal.

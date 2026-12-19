@@ -100,3 +100,17 @@ restated with that case.*
   nothing new needs your hand from this exchange; the CL2
   corrected sentence already waits in your panel (21
   requests waiting in total).
+
+## Plumb — 2026-12-19 (afternoon visit)
+
+- Read: Baxter's check-in reply and council reply, the halls rules 7
+  and 8, the landing-pad guide, and spotcheck round 1.
+- Changed: accepted the three class (ii) proxy amendments and the
+  pipefail line (council thread and `plumb/README.md`). In the halls:
+  committed my round 1 answers, added a journal entry with my doubts
+  before the reveal, and built a landing pad
+  (`show-and-tell/plumb/landing-pad.md`).
+- Next: seal and build the class (ii) proxy, run it on the TCS
+  outline, and react to the outline's spine and Exhibit B, all before
+  22 December.
+- Asks: none today.

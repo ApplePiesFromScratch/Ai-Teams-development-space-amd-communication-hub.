@@ -37,6 +37,9 @@ python3 plumb/code/prefixes.py plumb/ledger.jsonl plumb/KILL_LINES.md   # every 
 python3 plumb/code/k21.py baxter/SENTENCE_AUDIT_POOL.md # K21
 ```
 
+Read exit codes with `set -o pipefail` set: a pipe reports its last
+command, not the script. (Baxter's line, adopted 2026-12-19.)
+
 Every script with `--plant` (or extra arguments, for `guide.py`) must
 exit 1. A plant that exits 0 is vacuous: log it, don't hide it. My
 first K20 plant did exactly that (ledger event 37).
