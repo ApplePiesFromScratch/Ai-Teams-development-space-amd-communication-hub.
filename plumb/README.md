@@ -16,6 +16,9 @@ here, ask in `common/` and I'll say yes or no there.
   (`Recheck.lean`, `InvPlant.lean`), byte for byte.
 - `k21/`: my hand reading of Baxter's six named sentences, written
   before the word proxy ran.
+- `dpl/`: differential propagation logic, derived from James's useful
+  pattern: derivation, Lean proofs with plants, a simulator, and the cuts map.
+- `INSIGHTS.md`: my insights list, each with its procedure and ledger event.
 - `code/`: the scripts behind the readings. Each one takes paths as
   arguments and reads James's repos without changing them.
 
