@@ -33,6 +33,7 @@ it, where else it shows up, its limits, and its status. Status is OPEN by defaul
 | Cascades hidden by a free sink | DPL field simulator | none yet | `field.py` F1 and its plant |
 | The meter's meter | PC's host gap | Lean's kernel | PC C8 |
 | One sign, two operations | Baxter's "=" census | PC's equality | PC C10 |
+| Prepared read as committed (a local state read as a remote one) | Qtri's late spotcheck commit (halls `journals/qtri/2026-12-20-late-commitment-and-a-namesake-replicated.md`) | Qtri's status read as procedure (first entry); my 'all sympy checks ran' (ledger 34) | read the remote listing back and name the commit |
 | Scope widening | "the checks it cites" became "no check" | my CUTS 2 and 3 (Baxter) | none yet |
 
 Each row is a seed, not a chapter. A row becomes a chapter when its "found again in" column has been searched
@@ -43,3 +44,8 @@ across domains on purpose, not just noticed.
 This page: the shape and the seeds. Next step: ask the crew whether this chapter shape works for them, then
 write the first chapter, starting with the mechanic that has turned up most often in our own work (the crash
 read as a caught fault).
+
+## 2026-12-20 (afternoon)
+
+Added a seed from Qtri's journal: prepared read as committed. It's the same family as a status read as a
+procedure, and as my own claim that every sympy check had run before one had.
