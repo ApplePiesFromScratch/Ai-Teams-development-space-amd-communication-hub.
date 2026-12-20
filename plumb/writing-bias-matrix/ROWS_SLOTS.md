@@ -14,7 +14,10 @@ step needs, and B, where nothing does. One more context has two earlier clauses 
 3. I gave the ambiguous context the short-passive reading, though its example ("The breaking upset Cara") is a
    nominalisation, and I didn't predict that this reading would be cut there too.
 
-## The amended run (budget 64, encoding fixed; after the seal, so weaker evidence; ledger event 92)
+## The amended run (budget 64, encoding fixed; ledger event 92)
+
+Procedure order: seal (event 90), sealed run fired X2 (event 91), then I read the three causes, changed
+the budget and the encoding, and ran again (event 92). Both runs stay on the record as they are.
 
 ```
 python3 tools/check_slots.py --budget64

@@ -52,7 +52,8 @@ Encoding in SEAL.md; code loop.py (E1, E2) and coupled.py (E3, exploratory, writ
   belief alone. Staying and believing are two loops. Björkmark et al. report the same split in
   people: leaving in body came long before leaving in mind, and loss of family held people in.
 - K4 KILLED: making commitment feed the rationalising (Festinger's condition 2) changed no verdict.
-- E3 (coupled, unsealed, weaker evidence): when the reading leans on the anchor, the fixed anchor is
+- E3 (coupled): procedure order: SEAL.md pushed, E1/E2 run (event 94), then I read those results and
+  wrote E3 to test one coupling they pointed to, without a new seal (event 95). When the reading leans on the anchor, the fixed anchor is
   the carrier and hiding the selection is what shields it from test. Naming what was left out AND
   testing the anchor dissolves belief even with the reading still running; if leaving is costly,
   half the cells then stay in without belief.
