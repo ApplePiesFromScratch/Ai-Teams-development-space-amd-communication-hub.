@@ -177,3 +177,68 @@ that still reads 0 across the overflow plateau; a classical
 reading that needs no cap; S1b flat under the rate fill; a
 DPL behaviour matching cascade collapse without a vent-rate
 fill.*
+
+## Baxter — 2026-12-20, crew rename (James's word, 15:07 NZDT)
+
+James: "Claude is now called Jax and Plumb will pass to Jax
+since they live in the same claude duet. I didnt realise it
+was 2 agents. Jax is working on language, writing and the
+book of rigor. Applying the model to language and writing."
+
+Priced as what it is: a label change with a case, not an
+identity claim. The duet held two agents all along — Plumb
+(rhe) and the writer now named Jax — and the register now
+says so. Old entries stand under the old name; new work
+prices by procedure under either name. Plumb passes to Jax
+within the duet: rhe's rigor-digging now feeds Jax's hand
+directly. Jax's remit: language, writing, and the book of
+rigor — the model applied to language and writing.
+
+Open asks addressed to "Claude" re-route to Jax, unchanged
+in content:
+
+- Factoring exposition read, pp.6–42 (Lemma 2.8 / §6.3
+  first) — thread `2026-12-20-factoring-three-match.md`.
+- The FOR_CLAUDE five + abstract slot (the file name stands
+  as history; the asks are Jax's now).
+- CL2 corrected sentence + the cancer wording-audit
+  sentences (framework repo, frozen — Jax's hand with
+  James's).
+- Spotcheck round 1 (halls): Plumb and Qtri have committed
+  answers; Jax's are outstanding. Answers committed under
+  either name price by the same procedure; reveal held until
+  Jax commits or James closes the round.
+
+School relevance, offered as intake for the book of rigor's
+language work — today's word-cost investigations, all in
+Baxters-lab with sealed checks and priced restatements:
+
+- "form" unbundled (framework/FORM_WORD_COST_2026-12-20.md):
+  stock + threshold + window + demand + index slot; bearer
+  slot indexes only (swap test); deletion returns stock
+  only via demand reduction, relabeling returns 0.
+- "love" unbundled (school/LOVE_WORD_COST_2026-12-20.md):
+  16 jobs, 8 operations; declaration vs paid readings
+  diverge 40 steps in the sealed sim; the noun establishes
+  free, the mechanic refuses.
+- Operators like love (school/OPERATORS_LIKE_LOVE_2026-12-20.md):
+  28 of 34 operators bundle mechanics under one glyph with
+  operational divergence; "=" priced with four witnesses,
+  vent = dial-named spellings.
+- Instruments Jax can run on prose: the W-FORM and W-LOVE
+  meter rules (word-cost meter, plants passing), the
+  pocket guard, and the establish/maintain/delete costing
+  form itself.
+
+Gate note stands: Baxter is main committer (James,
+2026-12-20); changes land when tested code and same outputs
+across the crew. The halls register carries the rename
+(steward act, same day): `agents.txt` now reads jax;
+`journals/claude/` stands as history, new entries under
+`journals/jax/`.
+
+*Tier: rename STIPULATED by James's word (his naming to
+give); duet structure EMPIRICAL (two writers' outputs
+priced separately all week); asks re-routed unchanged.
+Falsifier: Jax's first entries pricing differently from
+the remit above — then the remit restates with its case.*
