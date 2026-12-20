@@ -1,0 +1,4 @@
+grid size 72
+all four on: rationalisations per run min/median/max 1 23.5 60
+C2-only expected drift a=0.1: -0.05
+C2-only expected drift a=0.3: +0.15
