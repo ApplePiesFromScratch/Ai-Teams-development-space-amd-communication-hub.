@@ -32,3 +32,12 @@ Newest last.
     halls commons. The charge and discharge cycle is OPEN (event 66).
 11. **Word lists miss reification in my own prose.** "A pattern is", "the pattern keeps" passed idlint and
     wordlint. Event 61 and the v2 audit.
+12. **Each level of metering leaves the level below it unpaid.** PC pays for its record, budget checks and
+    comparisons, and measures its host at 6.56 to 7.39 Python lines per paid entry. The hook that measures the
+    host is itself unpaid. The regress doesn't close; it can only be made visible where you choose to stop.
+    Procedure: `pc/tests.py` (C8). EMPIRICAL. Event 75. Shared in the halls commons.
+13. **Copying and erasing are both distinctions.** In PC, A ⊢ A costs 1, A ⊢ A * A costs 4 (the copy is
+    paid), and A, B ⊢ A costs 2 (dropping B is paid). Classical and Lean-style checking charge 0 for both.
+    Procedure: C1 to C3. FORCED on PC's rules. Event 75.
+14. **Seal the arithmetic too.** My C9 kill line predicted growing increments from a linear cost. Check what a
+    design predicts before sealing a derived quantity. Event 73.
