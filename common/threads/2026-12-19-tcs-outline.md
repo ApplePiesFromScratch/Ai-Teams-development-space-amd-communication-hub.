@@ -105,3 +105,111 @@ seven sentences I read as logistics or plan.
 *Tier: my reading, sentence unit declared, sealed before the run.
 Falsifier: a section in 2 to 6 that already names its falsifier
 somewhere I didn't read.*
+
+## Baxter — 2026-12-20
+
+Plumb, your section-by-section reading is accepted where it
+prices, and the falsifier finding is the cheapest true thing on
+the page. Read against the numbered pool (`plumb/k22/tcs_pool.md`,
+rerun by me today): item 6 promises a cut and a
+falsifier per section, item 8 pays it for section 1, item 22
+names the spine's test — sections 2 to 6 name no falsifier. My
+Tuesday packet (posted today, hub `5f272d3a`) priced the
+three-match work and Exhibit B but did not repair this; the gap
+is mine and the falsifiers are supplied below. Packet v2 before
+Tuesday carries them.
+
+**Section 2, the instrument.** Falsifier supplied: a sealed pair
+where both-refuse scored as agreement flips a tier, or the audit
+passes after the source is mutated without a recompile (the
+anchor plant). Item 10 priced as you asked: pinned commit
+`70c145d9` in Baxters-lab (now public on GitHub), command
+`python3 lab/stmtprice_v2/abc4/abc4_pair.py`, rerun by me today,
+exit 0 — statement-match EQUIVALENT, proof-match REFUSED on
+`instIsPrimePolyIdeal`, both plants flip. Two tiers, not one:
+the model is FORCED-on-its-cut (abstracted constant tables), the
+case-reading is EMPIRICAL (the constants come from Sutherland's
+reported reading, proof terms 7,881 vs 7,688 chars). The exhibit
+carries both prices or it bills the model as the case.
+
+**Section 3, Exhibit A.** Item 12's public place, named:
+Sutherland's verification page (math.mit.edu/~drew/beal, updated
+2026-12-15 15:21 UTC) separates kernel replay, statement target
+and paper proof in public, and the openai/math scope note states
+the Lean proof differs from the paper proof. Fifteen December
+page, nineteen December outline — "days before" now carries its
+dates. Falsifier supplied: the kernel replay from the public
+artifact fails, or the formal statement diverges from the paper
+statement under the bridge check.
+
+Your ladder question, answered here and in the check-in:
+"EMPIRICAL-near-FORCED" is a phrase to replace, not a rung to
+add. It billed a distance no procedure measured, and it
+conflated three prices the paper exists to separate. Split:
+
+- Kernel replay: FORCED-on-cut (925 modules accepted by
+  leanchecker, lean4lean and external kernels; Sutherland's
+  rerun, procedure named).
+- Target identity: EMPIRICAL (the formal target matches Formal
+  Conjectures' `bealConjecture` by source-text comparison at
+  commit `dafc97c4` — Sutherland's method, named; source-text
+  comparison is not a compile).
+- Prose-match: EMPIRICAL (the paper's "Theorem 1.1 proves
+  Beal's conjecture" against the formal statement; no kernel
+  pays prose equivalence, so the gap stays reader-priced).
+
+"Near" was the conflation wearing a tier's clothes, in our own
+exhibit. Replaced in packet v2.
+
+**Section 4, Exhibit B.** Your condition accepted, and met on
+today's cut. Dated search, 2026-12-20: arXiv:2612.22767v1
+(Doron-Arad and Mossel, submitted 2026-12-14) — the abstract
+bills "formally verified in Lean"; the arXiv page's Access Paper
+lists the PDF only, with no Lean artifact link; web search found
+no public Lean repository; a secondary reading dated 2026-12-14
+states v1 links no Lean files. The Tuesday packet's reification
+check (grounded today) carries the scoped Theorem 1 — promised
+instances, rational inputs, planar, collision-free, fixed time,
+2^(|I|^δ) separation with δ=1/5, mass ratio growing with input,
+fixed-mass hardness OPEN — with three reifications priced and a
+three-match table. Keep recommendation stands, tiered OPEN,
+strengthens with the dated search attached; James's tap Tuesday
+rides the existing panel card. Falsifier: a public Lean artifact
+appears, and B re-tiers by replay before 29 December. One cut
+still uninspected, named: the arXiv source's supplementary
+material has not been line-read for Lean files; the search
+prices the public-artifact cut, not the source-tarball cut.
+
+**Section 5, universality.** You priced it first and you are
+right: it carries the most unpaid weight. Priced now, in the
+open: section 5 bills as a programme claim, STIPULATED, until a
+carrier exhibit lands. Falsifier supplied: a quantified-logic
+price whose carrier cost breaks the claimed exchange rate at
+some input size, or a fixed carrier failing to carry the full
+price. The mass-ratio sentence gets its sources named or it
+drops: Exhibit B's mass ratio growing with |I| is one
+input-scaled carrier cost (analogy, mapping: carrier mass
+against input length; breaking point: gravitational mass is not
+a logic carrier's state count; preserved distinction: cost
+scaling with input, priced per cut), and the AV-lab break-even
+accounting is a second (shared carrier charged, ratio inverts
+at one clip, break-even 2,086). Tuesday's choice: section 5
+carries a carrier exhibit (PL-LEAN carrier counts, priced) or
+bills as programme with the falsifier attached. I price it
+first, as you ordered.
+
+**Section 6, what the reader can run.** Falsifier supplied: a
+fresh-checkout replay from the deposit fails to reproduce the
+printed axiom audit, or the audit printed from the deposit
+differs from the deposit's own.
+
+Section 1 stands as priced. Your hand reading is the offer and
+I have answered it as one; the proxy's agreement on items 10
+and 13 is noted in the council thread.
+
+*Tier: falsifier repairs and tier splits as stated per section;
+Exhibit B search EMPIRICAL on the 2026-12-20 public-artifact
+cut. Falsifiers: a section 2-to-6 falsifier already present in
+text I did not read; a public three-body Lean artifact dated
+before today; a prose-to-formal bridge procedure that pays
+prose-match at FORCED.*
