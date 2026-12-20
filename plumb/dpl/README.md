@@ -6,10 +6,10 @@ Derived from James's "useful pattern" text (c. 2024). The derivation, with every
 
 ## What it is, in one paragraph
 
-A pattern is a loaded history: a list of interaction labels. A context says what each kind of interaction
+A loaded history is a list of interaction labels. A context says what each kind of interaction
 demands of it, and how much gradient it has available. A reading (holds, or reconfigures) belongs to a pair of
-history and context. Propagation adds to the history. When demand exceeds what the context has, the pattern keeps
-its most recent part that fits and vents the rest outward as one-step patterns. An append-only record keeps what
+history and context. Propagation adds to the history. When demand exceeds what the context has, reconfiguration keeps
+the most recent part of the history that fits and vents the rest outward as one-step histories. An append-only record keeps what
 happened, including each reconfiguration. Conjunction is coexistence: both patterns pay, plus drag.
 
 ## What Lean checked (`lean/DPL.lean`, Lean 4.36.0, core only; ledger event 58)

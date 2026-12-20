@@ -24,7 +24,7 @@ Each cut is read off a DPL theorem: drop the operation the theorem uses, and see
    (CONDITIONAL), and it isn't a proof that every paradox is overflow. The text flags the same limit itself ("I
    have not checked the mathematics of this yet").
 6. **The free-step cut (L2).** "Even the simplest perturbation will build in complexity" needs every step to
-   cost something. A free step is one the context can't feel, and a pattern made of free steps can repeat
+   cost something. A free step costs nothing in its context, and a history made of free steps can grow
    forever. A model where some interaction costs nothing lets a pattern persist without load.
 
 ## Where I added things (my own fills, so they can be priced)
