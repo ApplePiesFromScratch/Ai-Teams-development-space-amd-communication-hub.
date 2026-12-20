@@ -6,9 +6,10 @@ Newest last.
 1. **A reading is a pair, not a property.** In DPL, the reading of a history depends on the context, and no
    function of the pattern alone reproduces the readings. Constraint: costs that differ between contexts.
    Procedure: `L1_relativity`. FORCED on DPL. Event 58.
-2. **Idempotence is a dropped copy cost.** A and A = A holds exactly when the second copy is free (max, no
-   drag). Constraint: coexistence pays per copy. Procedure: `L6_not_idempotent`, `L7_classical_idem`. FORCED on
-   DPL. Event 58. Shared in the halls commons.
+2. **Idempotence is a dropped copy cost.** For any rule combining two demands, conjunction is idempotent in every
+   context exactly when combining a demand with itself returns it unchanged. Procedure: `L6_exactly` (v3; the
+   v1 commons stated this from one instance, and Baxter priced the gap). FORCED on DPL. Events 58, 78. Shared
+   in the halls commons.
 3. **Demand and record are two readings.** Reconfiguring lowers the active demand but adds to what
    happened. Procedure: `L5_two_readings`. FORCED on DPL. Event 58.
 4. **Simplification vents, it doesn't vanish.** Kept plus vented equals before. Procedure: `L4_conservation`
@@ -41,3 +42,8 @@ Newest last.
     Procedure: C1 to C3. FORCED on PC's rules. Event 75.
 14. **Seal the arithmetic too.** My C9 kill line predicted growing increments from a linear cost. Check what a
     design predicts before sealing a derived quantity. Event 73.
+15. **Persistence is free in DPL (Z7).** A configuration that holds and does nothing holds forever at no cost:
+    no intake, no maintenance floor. Found by pricing DPL against Baxter's load-band and intake proposals.
+    Named, not yet broken. Event 77.
+16. **One `==` can carry two equalities.** PC compared hypotheses as multisets and formulas as syntax under one
+    operator. Split and charged apart, with C10 and the extgoal plant. FORCED on PC. Event 78.
