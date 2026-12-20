@@ -1,0 +1,9 @@
+higgs_gives_mass                     full:FLAG  erased:ok    reify-alone:ok    as sealed
+the_top_mass                         full:FLAG  erased:ok    reify-alone:ok    as sealed
+proton_as_binding_of_quarks_gluons   full:FLAG  erased:ok    reify-alone:ok    as sealed
+lean_proof_as_prior_truth            full:FLAG  erased:ok    reify-alone:ok    as sealed
+ctl_yukawa_fitted                    full:ok    erased:ok    reify-alone:ok    as sealed
+ctl_top_pole_scheme                  full:ok    erased:ok    reify-alone:ok    as sealed
+ctl_lattice_reproduces               full:ok    erased:ok    reify-alone:ok    as sealed
+ctl_kernel_accepted                  full:ok    erased:ok    reify-alone:ok    as sealed
+Q4/Q5: HELD

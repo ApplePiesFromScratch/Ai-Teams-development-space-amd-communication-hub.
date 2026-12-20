@@ -1,0 +1,5 @@
+main: exit 0, 7 theorems, non-standard axioms: none
+plant P1_inverse.lean: caught at the plant (exit 1, error lines [55])
+plant P2_erased_flags.lean: caught at the plant (exit 1, error lines [55])
+plant P3_reify_alone_flags.lean: caught at the plant (exit 1, error lines [55])
+Promote gate: PASS
