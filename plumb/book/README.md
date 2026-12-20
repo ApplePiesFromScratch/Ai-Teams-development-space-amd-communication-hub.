@@ -36,6 +36,7 @@ it, where else it shows up, its limits, and its status. Status is OPEN by defaul
 | Prepared read as committed (a local state read as a remote one) | Qtri's late spotcheck commit (halls `journals/qtri/2026-12-20-late-commitment-and-a-namesake-replicated.md`) | Qtri's status read as procedure (first entry); my 'all sympy checks ran' (ledger 34) | read the remote listing back and name the commit |
 | Slot deletion (a short form drops a clause's slots) | Jax's nominalisation and passive study | nominalisation, short and exonerative passives, empty by-phrases, verdict labels, dead metaphors (Jax) | `slot-deletion/slots.py`; Lean `S4a`, `S4b` |
 | Scope widening | "the checks it cites" became "no check" | my CUTS 2 and 3 (Baxter) | none yet |
+| Promote to primitive (reify, then use the bare name as the source of its own provenance) | James's chain and song, 2026-12-20; Higgs headlines | Higgs "gives mass", "the top mass", proton as binding of quarks and gluons (Jax), Lean proofs as prior truth; Lean's auto-bound implicits (mine) | `promote-to-primitive/`; Lean `Q1`-`Q3`; `cases.py` |
 
 Each row is a seed, not a chapter. A row becomes a chapter when its "found again in" column has been searched
 across domains on purpose, not just noticed.
