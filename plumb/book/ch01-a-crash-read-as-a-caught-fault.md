@@ -40,14 +40,20 @@ Each is the same three steps: one bit read, cause dropped, bit promoted to a ver
 yet tested here.
 
 ## How deep it goes
-Every gate in `plumb/` (DPL, DPL2, DPL3, Slots, Promote) rests on reading the failure's line and message.
-None of them reads the failure's kind beyond that regex. A plant that fails at its own line for the wrong
-reason would still pass. OPEN: a gate that checks the plant fails with the expected message, not only at
-the expected line.
+Every gate in `plumb/` (DPL, DPL2, DPL3, Slots, Promote) rested on reading the failure's line and an
+exclusion list. A plant that failed at its own line for the wrong reason would still pass, and one did:
+a true statement with a broken proof passed my old Promote gate as a caught plant.
+
+2026-12-21, cause gate (`plumb/cause-gate/`): of 16 plants, 13 failed only because a tactic gave up,
+which shows the tactic couldn't prove the claim, not that the claim is false. Reading "unproved" as
+"false" is the same mechanic one step finer. The fix: a plant counts only when a refutation of its exact
+statement compiles. All 16 claims turned out false and are now refuted; my sealed guess that some plant
+failed by a misfire was wrong (none did).
 
 ## Coupled to the checker
 PC's tests (`plumb/pc/tests.py`) name the test that fired for each plant, which reads cause, not one bit.
-The Lean gates read line plus an exclusion list. Not yet: an expected-message check per plant.
+The Lean gates read line plus an exclusion list, and `cause-gate/causegate.py` adds a compiled refutation
+per plant. Not yet: causegate run against DPL and DPL2's own files, and against James's repos' checks.
 
 ## Relation to other chapters
 It's the promotion mechanic (`plumb/promote-to-primitive/`) inside our own instruments: the output bit is

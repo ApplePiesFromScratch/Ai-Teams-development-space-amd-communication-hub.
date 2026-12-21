@@ -1,0 +1,6 @@
+[META] main with autoImplicit off: compiles
+  M1_typo.lean                 fails at plant: NO   kind: MISFIRE  no refutation file                       -> REFUSED
+  M2_true_broken.lean          fails at plant: yes  kind: MISFIRE  refutation FAILS: /tmp/cg_META_M2_true_b -> REFUSED
+  M3_sorry_refute.lean         fails at plant: yes  kind: GAVE-UP  refutation FAILS: /tmp/cg_META_M3_sorry_ -> REFUSED
+  M4_no_refutation.lean        fails at plant: yes  kind: GAVE-UP  no refutation file                       -> REFUSED
+causegate: FAIL (0/4 caught with cause)

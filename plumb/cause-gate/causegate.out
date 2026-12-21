@@ -1,0 +1,20 @@
+[DPL3] main with autoImplicit off: compiles
+  P1.lean                      fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+  P10.lean                     fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+  P11.lean                     fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+  P12.lean                     fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+  P13.lean                     fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+  P2.lean                      fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+  P4.lean                      fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+  P5.lean                      fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+  P6.lean                      fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+  P7.lean                      fails at plant: yes  kind: DECIDED  refutation compiles                      -> CAUGHT WITH CAUSE
+  P8.lean                      fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+[Slots] main with autoImplicit off: compiles
+  P1.lean                      fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+  P2.lean                      fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+[Promote] main with autoImplicit off: compiles
+  P1_inverse.lean              fails at plant: yes  kind: DECIDED  refutation compiles                      -> CAUGHT WITH CAUSE
+  P2_erased_flags.lean         fails at plant: yes  kind: DECIDED  refutation compiles                      -> CAUGHT WITH CAUSE
+  P3_reify_alone_flags.lean    fails at plant: yes  kind: DECIDED  refutation compiles                      -> CAUGHT WITH CAUSE
+causegate: PASS (16/16 caught with cause)
