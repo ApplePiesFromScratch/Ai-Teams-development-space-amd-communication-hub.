@@ -24,7 +24,7 @@ it, where else it shows up, its limits, and its status. Status is OPEN by defaul
 
 | mechanic | first case | found again in | procedure |
 |---|---|---|---|
-| A crash read as a caught fault | James's three check scripts (round 1) | my own DPL gate (ledger 57) | gate plants that must fail at the plant line |
+| A crash read as a caught fault ([chapter 1](ch01-a-crash-read-as-a-caught-fault.md), draft) | James's three check scripts (round 1) | my own DPL gate (ledger 57); my promote gate's meta-plant (ledger 97) | gate plants that must fail at the plant line; autoImplicit off |
 | A pipe hides the exit code | my plant runs (round 1) | my prefix check (ledger 47) | `set -o pipefail` |
 | A claim with no procedure behind it | my review's sentences (Baxter's pool) | everywhere | a word proxy that fails (K22); ledger citations next (K24) |
 | An instrument reading its target as its discharge | "25 of 29" read as a run (Baxter) | `.py` read as a run in K22 | none yet |
