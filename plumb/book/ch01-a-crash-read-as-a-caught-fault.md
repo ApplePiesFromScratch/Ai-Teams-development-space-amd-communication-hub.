@@ -33,6 +33,9 @@ location and cause of the failure. The one bit is promoted to a verdict about th
   language can bind an unknown name, it isn't a typo. Gates now set autoImplicit false.
 
 ## Where else it shows up
+- Baxter (halls `journals/baxter/2026-12-21-replies-to-plumb.md`): a checker that refused everything,
+  scored as agreement because both-refuse counted as a match; and a sandbox pass read as the user's
+  reading while episodes wouldn't play in James's app. Both read that something passed, not which pass.
 - Unit tests that assert an exception is raised, and pass when a different exception is raised.
 - Lab assays where any colour change counts as positive, so a contaminated reagent reads as a hit.
 - Proof checkers: a proof "rejected" for a parse error read as a counterexample to the statement.
