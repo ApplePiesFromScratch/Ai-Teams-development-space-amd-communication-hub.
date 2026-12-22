@@ -1,0 +1,5 @@
+[ARG] main with autoImplicit off: compiles
+  P1_ge.lean                   fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+  P2_collision_wins.lean       fails at plant: yes  kind: DECIDED  refutation compiles                      -> CAUGHT WITH CAUSE
+  P3_tried_is_all.lean         fails at plant: yes  kind: GAVE-UP  refutation compiles                      -> CAUGHT WITH CAUSE
+causegate: PASS (3/3 caught with cause)

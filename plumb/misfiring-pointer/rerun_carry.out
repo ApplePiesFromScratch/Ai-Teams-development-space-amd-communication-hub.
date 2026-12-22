@@ -1,0 +1,10 @@
+jax   {'agreement': True, 'p': 0.1, 'deleted_heads': 2037, 'prior_reader': 0.407, 'copy_reader': 0.945, 'derived_prior': 0.4, 'derived_copy': 0.94} within 0.01
+jax   {'agreement': True, 'p': 0.3, 'deleted_heads': 6110, 'prior_reader': 0.404, 'copy_reader': 0.821, 'derived_prior': 0.4, 'derived_copy': 0.82} within 0.01
+jax   {'agreement': True, 'p': 0.5, 'deleted_heads': 10070, 'prior_reader': 0.398, 'copy_reader': 0.699, 'derived_prior': 0.4, 'derived_copy': 0.7} within 0.01
+jax   {'agreement': False, 'p': 0.1, 'deleted_heads': 2037, 'prior_reader': 0.394, 'copy_reader': 0.303, 'derived_prior': 0.4, 'derived_copy': 0.31} within 0.01
+jax   {'agreement': False, 'p': 0.3, 'deleted_heads': 6110, 'prior_reader': 0.392, 'copy_reader': 0.321, 'derived_prior': 0.4, 'derived_copy': 0.33} within 0.01
+jax   {'agreement': False, 'p': 0.5, 'deleted_heads': 10070, 'prior_reader': 0.398, 'copy_reader': 0.352, 'derived_prior': 0.4, 'derived_copy': 0.35} within 0.01
+unif  {'agreement': False, 'p': 0.1, 'deleted_heads': 2037, 'prior_reader': 0.244, 'copy_reader': 0.241, 'derived_prior': 0.25, 'derived_copy': 0.25} ties
+unif  {'agreement': False, 'p': 0.3, 'deleted_heads': 6110, 'prior_reader': 0.243, 'copy_reader': 0.255, 'derived_prior': 0.25, 'derived_copy': 0.25} DOES NOT TIE
+unif  {'agreement': False, 'p': 0.5, 'deleted_heads': 10070, 'prior_reader': 0.246, 'copy_reader': 0.256, 'derived_prior': 0.25, 'derived_copy': 0.25} DOES NOT TIE
+M3: FIRED

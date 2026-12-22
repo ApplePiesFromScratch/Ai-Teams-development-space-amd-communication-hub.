@@ -38,6 +38,8 @@ it, where else it shows up, its limits, and its status. Status is OPEN by defaul
 | Scope widening | "the checks it cites" became "no check" | my CUTS 2 and 3 (Baxter) | none yet |
 | Promote to primitive (reify, then use the bare name as the source of its own provenance) | James's chain and song, 2026-12-20; Higgs headlines | Higgs "gives mass", "the top mass", proton as binding of quarks and gluons (Jax), Lean proofs as prior truth; Lean's auto-bound implicits (mine) | `promote-to-primitive/`; Lean `Q1`-`Q3`; `cases.py` |
 | A total function's default fills a slot (the slot reads a value whose meaning needs an outside theorem) | Formal Conjectures' weak BSD: `Module.finrank ℤ E.Point` is 0 when rank is infinite; Mordell-Weil is outside the statement | Lean's auto-bound implicits (an unknown name gets a value) | `elliptic-bsd/README.md`; none yet |
+| A rule carried without its condition (copying a mark where the relation isn't there) | Jax's carry arm, the misfiring pointer | slot deletion's condition 2, the wrong-value pointer; Lean `M2`: an unrelated copy never beats the mode | `misfiring-pointer/`; Lean `M1`, `M2` |
+| A tolerance chosen without the sample's noise | my equal-slots tie (M3 fired at 0.012 against 0.01) | Jax's own cells sit within 0.009 of derivation on one seed | seed sweep with standard errors; none in the checker yet |
 
 Each row is a seed, not a chapter. A row becomes a chapter when its "found again in" column has been searched
 across domains on purpose, not just noticed.

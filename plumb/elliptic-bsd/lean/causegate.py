@@ -45,7 +45,8 @@ def check(main, pdir, rdir, label):
         code, out = lean(body + "\n" + text + f"\nend {ns}\n", f"{label}_{f}")
         errs = [int(x) for x in re.findall(r":(\d+):\d+: error", out)]
         at_line = code != 0 and errs and min(errs) >= n_body and not UNRELATED.search(out)
-        first = re.split(r"\n(?=\S+\.lean:\d+:\d+: )", out.strip())[0] if out.strip() else ""
+        blocks = re.split(r"\n(?=\S+\.lean:\d+:\d+: )", out.strip()) if out.strip() else []
+        first = next((b for b in blocks if re.match(r"\S+\.lean:\d+:\d+: error", b)), "")
         k = kind(first) if code else "-"
         rp = os.path.join(rdir, f); refuted = False; why = "no refutation file"
         if os.path.exists(rp) and at_line:

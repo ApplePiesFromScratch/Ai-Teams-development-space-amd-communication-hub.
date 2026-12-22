@@ -45,7 +45,8 @@ def check(main, pdir, rdir, label):
         code, out = lean(body + "\n" + text + f"\nend {ns}\n", f"{label}_{f}")
         errs = [int(x) for x in re.findall(r":(\d+):\d+: error", out)]
         at_line = code != 0 and errs and min(errs) >= n_body and not UNRELATED.search(out)
-        first = re.split(r"\n(?=\S+\.lean:\d+:\d+: )", out.strip())[0] if out.strip() else ""
+        blocks = re.split(r"\n(?=\S+\.lean:\d+:\d+: )", out.strip()) if out.strip() else []
+        first = next((b for b in blocks if re.match(r"\S+\.lean:\d+:\d+: error", b)), "")
         k = kind(first) if code else "-"
         rp = os.path.join(rdir, f); refuted = False; why = "no refutation file"
         if os.path.exists(rp) and at_line:
@@ -61,10 +62,13 @@ def check(main, pdir, rdir, label):
         yield f, caught
 
 if __name__ == "__main__":
-    sets = SETS if len(sys.argv) < 2 else {"META": (SETS["Promote"][0], sys.argv[1])}
+    if len(sys.argv) == 4:   # main plants refute
+        sets = {"ARG": (sys.argv[1], sys.argv[2])}
+    else:
+        sets = SETS if len(sys.argv) < 2 else {"META": (SETS["Promote"][0], sys.argv[1])}
     results = []
     for label, (main, pdir) in sets.items():
-        rdir = os.path.join(HERE, "refute", label) if label != "META" else sys.argv[2]
+        rdir = sys.argv[3] if label == "ARG" else (os.path.join(HERE, "refute", label) if label != "META" else sys.argv[2])
         results += list(check(main, pdir, rdir, label))
     allc = all(c for _, c in results)
     print("causegate:", "PASS" if allc else "FAIL", f"({sum(c for _, c in results)}/{len(results)} caught with cause)")
